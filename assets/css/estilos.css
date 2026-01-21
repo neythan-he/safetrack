@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ===============================
+   VARIABLES GLOBALES
+================================ */
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-dark: #1e40af;
+
+    --success: #16a34a;
+    --danger: #dc2626;
+    --warning: #f59e0b;
+
+    --bg-dark: #0f172a;
+    --bg: #f8fafc;
+    --panel: #ffffff;
+
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border: #e5e7eb;
+
+    --radius: 12px;
+    --font: 'Inter', sans-serif;
+
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px rgb(0 0 0 / 0.15);
+}
+
+/* ===============================
+   RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text-main);
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* ===============================
+   LOGIN
+================================ */
+.login-body {
+    background: var(--bg-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-wrapper {
+    max-width: 1000px;
+    width: 100%;
+    background: var(--panel);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: var(--shadow-lg);
+}
+
+.login-side-image {
+    flex: 1;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-side-image img {
+    width: 360px;
+}
+
+.login-form-container {
+    flex: 1;
+    padding: 60px;
+}
+
+.login-form-container h2 {
+    font-size: 1.9rem;
+    margin-bottom: .5rem;
+}
+
+.login-form-container .subtitle {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.login-form-container input {
+    width: 100%;
+    padding: .75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+.login-btn {
+    width: 100%;
+    padding: .75rem;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: var(--primary-hover);
+}
+
+/* ===============================
+   LAYOUT APP
+================================ */
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.header {
+    background: var(--bg-dark);
+    color: white;
+    padding: .75rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-md);
+}
+
+.header img {
+    height: 60px;
+}
+
+/* ===============================
+   SIDEBAR
+================================ */
+.sidebar {
+    width: 260px;
+    background: #1e293b;
+    padding: 2rem 1rem;
+}
+
+.sidebar h3 {
+    font-size: .75rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: .75rem 1rem;
+    border-radius: 8px;
+    color: #cbd5f5;
+    text-decoration: none;
+    margin-bottom: .25rem;
+    font-weight: 500;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,.08);
+}
+
+.sidebar a.active {
+    background: var(--primary);
+    color: white;
+}
+
+.sidebar a.emergencia-btn {
+    margin-top: 2rem;
+    background: #f97316;
+    color: white;
+}
+
+.sidebar a[href*="logout"] {
+    color: #ef4444;
+}
+
+/* ===============================
+   MAIN CONTENT
+================================ */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+/* ===============================
+   PANEL / CARD
+================================ */
+.panel {
+    background: var(--panel);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+.panel h2 {
+    margin-bottom: 1rem;
+}
+
+/* ===============================
+   FORMULARIOS
+================================ */
+.panel label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: .4rem;
+    font-weight: 600;
+}
+
+.panel input,
+.panel select,
+.panel textarea {
+    width: 100%;
+    padding: .7rem 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.panel textarea {
+    min-height: 120px;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.btn-primary {
+    margin-top: 1.5rem;
+    padding: .75rem 1.5rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+/* ===============================
+   ALERTAS
+================================ */
+.alert {
+    padding: 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #7f1d1d;
+}
+
+/* ===============================
+   MAPAS
+================================ */
+.map-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+#map-report {
+    width: 100%;
+    height: 320px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .login-side-image {
+        display: none;
+    }
+}
